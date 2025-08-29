@@ -1,0 +1,60 @@
+ @charset "UTF-8";
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: #c8c8c9;
+}
+header{
+    background: linear-gradient(to bottom, #2e7d32, #388e3c);
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+header h1{
+    margin: 0;
+    font-size: 2em;
+}
+header p{
+    margin-top: 5px;
+    font-style:italic ;
+}
+nav{
+     text-align: left;
+}
+main{
+    
+    background-color: white;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 5px;
+}
+h2{
+    color: #2e7d32;
+}
+article img, extra img{
+    display: block;
+    max-width: 100%;
+    margin: 10px auto;
+}
+.extra{
+    background-color: #a5d6a7;
+    padding: 15px;
+    border-radius: 5px;
+}
+.extra div{
+    list-style: none;
+    padding: 0;
+}
+.extra div::before{
+    content: "*";
+    color: darkgreen;
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: #2e7d32;
+    color:white;
+    font-size: 0.5cm;
+}
+

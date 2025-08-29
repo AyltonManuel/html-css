@@ -1,0 +1,7 @@
+@charset "UTF-8";
+*{
+    background-image: linear-gradient(to right, rgb(49, 10, 10), blue);
+}
+p{
+    text-align: justify;
+}

@@ -1,0 +1,17 @@
+@charset "UTF-8";
+body{
+    background-color: rgb(58, 6, 51);
+    font-family: 'Times New Roman', Times, serif;
+}
+h1#principal{
+    background-color: rgb(92, 20, 20);
+}
+.basico{
+    background-color: rgb(182, 145, 145);
+}
+.medio{
+    background-color: blue;
+}
+.avancado{
+    background-color: rgb(242, 255, 255);
+}
